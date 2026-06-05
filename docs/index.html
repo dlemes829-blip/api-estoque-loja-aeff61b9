@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>API estoque loja | Agent Nexus API Preview</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,sans-serif;background:#050b16;color:#edf6ff}.shell{min-height:100vh;background:radial-gradient(circle at 18% 8%,rgba(58,143,255,.26),transparent 30%),radial-gradient(circle at 88% 20%,rgba(52,211,153,.14),transparent 28%),linear-gradient(180deg,#071526,#050b16)}.top{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;background:rgba(5,12,24,.82);border-bottom:1px solid rgba(143,211,255,.18);backdrop-filter:blur(16px)}.brand{display:flex;align-items:center;gap:12px;font-weight:950}.mark{width:40px;height:40px;border-radius:8px;background:linear-gradient(135deg,#8fd3ff,#2f6bff);color:#06111f;display:grid;place-items:center}.status{color:#34d399;font-size:13px;font-weight:900}.hero{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:24px;padding:56px 5vw 28px}.eyebrow{margin:0 0 12px;color:#8fd3ff;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:950}.hero h1{margin:0;font-size:clamp(42px,6.4vw,84px);line-height:.93;letter-spacing:0}.hero p{max-width:760px;color:#bed5eb;font-size:20px;line-height:1.55}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}.btn{border:0;border-radius:8px;padding:14px 18px;font-weight:950;cursor:pointer}.primary{background:linear-gradient(135deg,#8fd3ff,#34d399);color:#06111f}.ghost{background:#10233b;color:#8fd3ff;border:1px solid rgba(143,211,255,.24)}.agent,.metric,.tableWrap,.activity{border:1px solid rgba(143,211,255,.18);background:linear-gradient(180deg,rgba(16,35,58,.88),rgba(8,21,38,.82));border-radius:8px}.agent{padding:22px}.agent strong{display:block;font-size:42px;margin:12px 0}.metrics{display:grid;grid-template-columns:repeat(4,minmax(150px,1fr));gap:14px;padding:20px 5vw}.metric{padding:18px}.metric span{display:block;color:#8fd3ff;font-size:12px;text-transform:uppercase;font-weight:950}.metric strong{display:block;font-size:34px;margin:8px 0}.metric small{color:#34d399;font-weight:850}.content{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:18px;padding:0 5vw 44px}.tableWrap{overflow:hidden}.tableHead{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:18px;border-bottom:1px solid rgba(143,211,255,.16)}.tableHead input{min-width:240px;background:#071526;border:1px solid rgba(143,211,255,.24);border-radius:8px;color:#edf6ff;padding:11px}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:16px 18px;border-bottom:1px solid rgba(143,211,255,.12)}th{color:#8fd3ff;text-transform:uppercase;font-size:12px}td small{display:block;color:#89a5c0}.tag{display:inline-flex;border-radius:999px;padding:6px 10px;background:#11365f;color:#8fd3ff;font-size:12px;font-weight:950}.activity{padding:18px}.activity h2{margin:0 0 14px}.activity ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}.activity li{display:flex;gap:10px;align-items:center;color:#c9dcf0}.activity li span{width:10px;height:10px;border-radius:50%;background:#34d399;box-shadow:0 0 14px #34d399}.foot{padding:18px 5vw;color:#7893ad}@media(max-width:940px){.hero,.content{grid-template-columns:1fr}.metrics{grid-template-columns:repeat(2,1fr)}.top{height:auto;align-items:flex-start;flex-direction:column;padding:16px 5vw}}
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div class="brand"><div class="mark">N</div><span>API estoque loja</span></div>
+      <div class="status">SaaS API online · Supabase · Dashboard</div>
+    </header>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">Agent Nexus Inventory SaaS</p>
+        <h1>Painel de estoque com entradas, saidas e alertas.</h1>
+        <p>Controle produtos, minimo de reposicao, valor parado em estoque e movimentacoes com API e Supabase.</p>
+        <div class="actions">
+          <button class="btn primary" onclick="nexusAction('Adicionar produto')">Adicionar produto</button>
+          <button class="btn ghost" onclick="nexusAction('Sincronizar Supabase')">Sincronizar Supabase</button>
+        </div>
+      </div>
+      <aside class="agent"><span>Workspace vivo</span><strong>API + UI</strong><p>Preview visual, rotas, smoke tests, schema Supabase e publish prontos para evoluir no Nexus.</p></aside>
+    </section>
+    <section class="metrics"><article class="metric"><span>SKUs</span><strong>128</strong><small>+14% nesta semana</small></article><article class="metric"><span>Baixo estoque</span><strong>42</strong><small>+21% nesta semana</small></article><article class="metric"><span>Entradas</span><strong>19</strong><small>+28% nesta semana</small></article><article class="metric"><span>Pedidos</span><strong>7</strong><small>+35% nesta semana</small></article></section>
+    <section class="content">
+      <div class="tableWrap">
+        <div class="tableHead"><div><strong>Operacao principal</strong><br><small>Dados demo conectaveis ao Supabase</small></div><input placeholder="Search records..." /></div>
+        <table><thead><tr><th>Registro</th><th>Proximo passo</th><th>Status</th></tr></thead><tbody><tr><td><strong>Cafe Especial 500g</strong><small>Mercearia</small></td><td>42 un</td><td><span class="tag">ok</span></td></tr><tr><td><strong>Caneca Ceramica Azul</strong><small>Utilidades</small></td><td>8 un</td><td><span class="tag">repor</span></td></tr><tr><td><strong>Filtro de Papel 103</strong><small>Mercearia</small></td><td>64 un</td><td><span class="tag">ok</span></td></tr><tr><td><strong>Garrafa Termica 1L</strong><small>Utilidades</small></td><td>5 un</td><td><span class="tag">critico</span></td></tr></tbody></table>
+      </div>
+      <aside class="activity"><h2>Agent status</h2><ul><li><span></span>Entrada registrada</li><li><span></span>Saida registrada</li><li><span></span>Alerta de reposicao</li><li><span></span>Valor de estoque recalculado</li></ul></aside>
+    </section>
+    <footer class="foot">API: GET /health · GET /api/items · POST /api/items · Banco: supabase/schema.sql</footer>
+  </main>
+  <script>
+    function nexusAction(action){ console.log("nexus_api_action", { action, at: new Date().toISOString() }); alert(action + " preparado no modo demo. Configure Supabase para persistir dados reais."); }
+  </script>
+</body>
+</html>
